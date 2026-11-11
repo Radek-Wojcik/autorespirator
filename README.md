@@ -11,7 +11,7 @@ Remote-controlled mechanical ventilator for first-aid and CPR training: an ESP32
 - **Hands-free, repeatable ventilation** — the mechanism compresses an Ambu bag the same way every stroke, so training scenarios do not depend on a person squeezing the bag.
 - **Tidal volume of about 450 ml per stroke** — measured for the needs of a paramedic running training courses.
 - **Wireless remote control** — two receiver channels, wired to the ESP32 as digital inputs, let the instructor trigger a stroke or toggle continuous ventilation from a distance.
-- **Two operating modes in the current firmware** — a single stroke (down to the lower end-stop, then up to the upper one) and a continuous loop of strokes, with a travel timeout as a safety net. [DO POTWIERDZENIA: czy istnieje nowszy firmware z regulacją częstotliwości? W folderze jest tylko Test_v2.]
+- **Two operating modes in firmware 1.0** — a single stroke (down to the lower end-stop, then up to the upper one) and a continuous loop of strokes, with a travel timeout as a safety net.
 - **Custom PCB** — ESP32, two stepper-motor drivers and end-stop inputs on one board.
 - **Designed with a paramedic** — built together with a practicing paramedic to match what a first-aid course needs.
 
@@ -39,7 +39,7 @@ Remote-controlled mechanical ventilator for first-aid and CPR training: an ESP32
 
 ## Firmware
 
-The ESP32 firmware (Arduino C++, `firmware/autorespirator_test_v2/`) steps both motors until an end-stop is hit or a 2.5 s timeout expires, waits 3 s after power-up before accepting any input, and reads the two remote channels with edge detection. This is the latest version in the project files (test version 2).
+The ESP32 firmware (Arduino C++, `firmware/autorespirator_v1_0/`) steps both motors until an end-stop is hit or a 2.5 s timeout expires, waits 3 s after power-up before accepting any input, and reads the two remote channels with edge detection. This is the official release, version 1.0.
 
 ## Project structure
 
