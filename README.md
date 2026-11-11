@@ -45,12 +45,13 @@ The ESP32 firmware (Arduino C++, `firmware/autorespirator_v1_0/`) steps both mot
 
 ```
 autorespirator/
+├── cad/         # STEP model of the mechanism
 ├── firmware/    # ESP32 firmware (Arduino C++)
 ├── pcb/         # Altium project, schematic, board, Gerber files
 └── docs/assets/ # photos and schematic
 ```
 
-[DO POTWIERDZENIA: model CAD mechanizmu (.f3z/STEP) — nie znalazłem go w „Projekty moje”.]
+The CAD model of the mechanism (Fusion 360, exported as STEP) is in [`cad/`](cad/).
 
 ## My role
 
