@@ -2,7 +2,7 @@
 
 Remote-controlled mechanical ventilator for first-aid and CPR training: an ESP32 board and two stepper drivers squeeze a standard Ambu bag so instructors can stay focused on the students.
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![MCU](https://img.shields.io/badge/MCU-ESP32-informational)
 
 <img src="docs/assets/side-view.jpg" alt="Side view of the AutoRespirator mechanism that compresses an Ambu bag" width="800">
 
@@ -59,7 +59,7 @@ Designed and built the device (mechanism, PCB, firmware) together with a paramed
 
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE).
+Copyright (c) 2026 Radosław Wójcik. All rights reserved. No use, copying, modification or distribution without the author's written permission. See [LICENSE](LICENSE).
 
 ## Author
 
